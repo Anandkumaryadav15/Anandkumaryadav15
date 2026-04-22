@@ -1,13 +1,24 @@
-<!-- 🔥 CUSTOM BANNER -->
+<!-- 🌌 DARK PREMIUM BANNER -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=220&section=header&text=Anand%20Kumar%20Yadav&fontSize=40&fontAlignY=35&desc=Generative%20AI%20Engineer%20%7C%20LLMs%20%7C%20Multi-Agent%20Systems&descAlignY=55&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0f2027&height=240&section=header&text=Anand%20Kumar%20Yadav&fontSize=42&fontColor=00F5FF&animation=fadeIn&desc=Generative%20AI%20Engineer%20%7C%20LLMs%20%7C%20Multi-Agent%20Systems&descAlignY=60&descSize=18"/>
 </p>
 
-<!-- 🔥 TYPING ANIMATION -->
+<!-- ⚡ TYPING ANIMATION -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Building+Production+AI+Systems;LLMs+%7C+RAG+%7C+LangChain+%7C+LangGraph;Multi-Agent+AI+Architect;AI+Automation+%7C+Voicebots+%7C+OCR&center=true&width=600&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F5FF&lines=Building+Production+AI+Systems;LLMs+%7C+RAG+%7C+LangChain+%7C+LangGraph;Multi-Agent+AI+Engineer;AI+Automation+%7C+Voicebots+%7C+OCR&center=true&width=650&height=45">
+</p>
+
+<!-- 🌐 SOCIAL LINKS -->
+
+<p align="center">
+  <a href="mailto:kbananddyadavv@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0f2027?style=for-the-badge&logo=gmail&logoColor=00F5FF">
+  </a>
+  <a href="https://www.linkedin.com/in/anand-kumar-yadav-685950140">
+    <img src="https://img.shields.io/badge/LinkedIn-0f2027?style=for-the-badge&logo=linkedin&logoColor=00F5FF">
+  </a>
 </p>
 
 ---
